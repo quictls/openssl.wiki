@@ -1,3 +1,18 @@
+# Current Branches
+
+The current branches (2021-12-02) are:
+
+* [OpenSSL_1_1_1l+quic](https://github.com/quictls/openssl/tree/OpenSSL_1_1_1l%2bquic)
+* [openssl-3.0.0+quic](https://github.com/quictls/openssl/tree/openssl-3.0.0%2bquic)
+
+Since we don't create release tarballs, you will want to get the code via git:
+
+```
+git clone https://github.com/quictls/openssl.git -b openssl-3.0.0+quic
+```
+
+Update the branch name as appropriate. Git allows many options to downloading code, feel free to reduce the depth via `--depth` and/or checkout a specific SHA hash. Using git submodules allows your project to specify a particular SHA hash, so you won't get unexpected results when building.
+
 # Official Branches
 
 The first official releases are **[openssl-3.0.0-alpha12+quic](https://github.com/quictls/openssl/tree/openssl-3.0.0-alpha12%2bquic)** and **[OpenSSL_1_1_1j+quick](https://github.com/quictls/openssl/tree/OpenSSL_1_1_1j%2bquic)**.
